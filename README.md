@@ -37,7 +37,6 @@ where `v` is the train's speed and `c` is the speed of light. At 60% of light sp
 | `index.html` | Page layout: slider, two canvases, tick counters |
 | `style.css` | Styling and colours |
 | `script.js` | Animation loop, light path and tick counting |
-| `light_clock_time_dilation.html` | Earlier single-file version |
 
 ## Run it locally
 
