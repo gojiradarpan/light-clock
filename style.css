@@ -19,11 +19,17 @@ body {
   color: var(--text);
   line-height: 1.5;
 }
-.back {
-  display: block; max-width: 680px; margin: 0 auto 14px;
-  color: var(--text); font-weight: bold; text-decoration: none;
+.site-nav {
+  display: flex; justify-content: space-between; align-items: center;
+  max-width: 680px; margin: 0 auto 14px; padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
 }
-.back:hover { color: var(--accent); }
+.site-nav a {
+  color: var(--text); font-weight: 600; font-size: 15.2px; text-decoration: none;
+}
+.site-nav a:hover { color: var(--accent); }
+.home { display: flex; align-items: center; gap: 10px; }
+.home img { width: 36px; height: 36px; }
 
 .box {
   max-width: 680px;
