@@ -30,18 +30,6 @@ The train clock's ticks are slowed by:
 
 where `v` is the train's speed and `c` is the speed of light. At 60% of light speed, the train clock runs at 80% of the platform clock's speed.
 
-## Files
-
-| File | What it does |
-|------|--------------|
-| `index.html` | Page layout: slider, two canvases, tick counters |
-| `style.css` | Styling and colours |
-| `script.js` | Animation loop, light path and tick counting |
-
-## Run it locally
-
-No install needed. Clone the repo and open `index.html` in a browser.
-
 ## Author
 
 Darpan Bhandari · [Portfolio](https://gojiradarpan.github.io/my-website/projects/personal-projects/)
